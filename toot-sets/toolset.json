@@ -1,0 +1,50 @@
+{
+	"planModeAnalysis": {
+		"tools": [
+			"codebase",
+			"search", 
+			"searchResults",
+			"usages",
+			"filesystem",
+			"findTestFiles",
+			"problems",
+			"testFailure",
+			"changes"
+		],
+		"description": "Core tools for codebase analysis and investigation in Plan Mode",
+		"icon": "search-sparkle"
+	},
+	"planModeResearch": {
+		"tools": [
+			"fetch",
+			"websearch", 
+			"openSimpleBrowser",
+			"context7",
+			"Context7",
+			"github-mcp-server",
+			"githubRepo"
+		],
+		"description": "External research and documentation tools for gathering implementation details",
+		"icon": "globe"
+	},
+	"planModeEnvironment": {
+		"tools": [
+			"extensions",
+			"vscodeAPI",
+			"pylance mcp server",
+			"getPythonEnvironmentInfo",
+			"getPythonExecutableCommand",
+			"listNotebookPackages"
+		],
+		"description": "Tools for inspecting development environment and configurations without modifications",
+		"icon": "settings"
+	},
+	"planModeTerminal": {
+		"tools": [
+			"terminalLastCommand",
+			"terminalSelection"
+		],
+		"description": "Read-only terminal inspection tools for understanding recent commands and context",
+		"icon": "terminal"
+	}
+}
